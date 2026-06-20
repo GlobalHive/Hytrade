@@ -8,7 +8,7 @@ import com.clayrok.hytrade.helpers.TranslationHelper;
 import com.clayrok.hytrade.data.NotificationData;
 import com.hypixel.hytale.component.Ref;
 import com.hypixel.hytale.component.Store;
-import com.hypixel.hytale.math.vector.Vector3d;
+import com.hypixel.hytale.math.vector.Location;
 import com.hypixel.hytale.server.core.HytaleServer;
 import com.hypixel.hytale.server.core.NameMatching;
 import com.hypixel.hytale.server.core.command.system.CommandContext;
@@ -21,10 +21,12 @@ import com.hypixel.hytale.server.core.universe.PlayerRef;
 import com.hypixel.hytale.server.core.universe.Universe;
 import com.hypixel.hytale.server.core.universe.world.World;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
+import org.joml.Vector3d;
 
 import java.time.Instant;
 import java.util.List;
 import java.util.UUID;
+import java.util.Vector;
 
 public class TradeCommand extends AbstractPlayerCommand
 {
@@ -112,6 +114,6 @@ public class TradeCommand extends AbstractPlayerCommand
         Vector3d player1Pos = sender.getTransform().getPosition();
         Vector3d player2Pos = target.getTransform().getPosition();
 
-        return !tradeFromFarPerm && player1Pos.distanceTo(player2Pos) > HytradeConfig.get().getTradeMaxDistance();
+        return !tradeFromFarPerm && player1Pos.distance(player2Pos) > HytradeConfig.get().getTradeMaxDistance();
     }
 }

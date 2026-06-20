@@ -15,11 +15,11 @@ import com.clayrok.hytrade.pages.TradePanel;
 import com.hypixel.hytale.component.Ref;
 import com.hypixel.hytale.component.Store;
 import com.hypixel.hytale.event.EventRegistry;
-import com.hypixel.hytale.math.vector.Vector3d;
 import com.hypixel.hytale.protocol.packets.interface_.Page;
 import com.hypixel.hytale.server.core.Message;
 import com.hypixel.hytale.server.core.entity.entities.Player;
 import com.hypixel.hytale.server.core.event.events.player.PlayerDisconnectEvent;
+import com.hypixel.hytale.server.core.inventory.InventoryComponent;
 import com.hypixel.hytale.server.core.inventory.ItemStack;
 import com.hypixel.hytale.server.core.inventory.container.ItemContainer;
 import com.hypixel.hytale.server.core.permissions.PermissionsModule;
@@ -38,6 +38,7 @@ import java.util.concurrent.TimeUnit;
 
 import net.milkbowl.vault2.economy.Economy;
 import org.checkerframework.checker.nullness.compatqual.NonNullDecl;
+import org.joml.Vector3d;
 
 
 public class Hytrade extends JavaPlugin
@@ -105,7 +106,7 @@ public class Hytrade extends JavaPlugin
         {
             for (int j = i + 1; j < positions.size(); j++)
             {
-                if (positions.get(i).distanceSquaredTo(positions.get(j)) > maxDistanceSqr)
+                if (positions.get(i).distanceSquared(positions.get(j)) > maxDistanceSqr)
                 {
                     return false;
                 }
@@ -224,8 +225,7 @@ public class Hytrade extends JavaPlugin
                 Ref<EntityStore> ref = playerRef.getReference();
                 Store<EntityStore> store = ref.getStore();
                 Player player = store.getComponent(ref, Player.getComponentType());
-                ItemContainer itemContainer = player.getInventory().getCombinedStorageFirst().getContainerForSlot((short)0);
-
+                ItemContainer itemContainer = store.getComponent(ref, InventoryComponent.Storage.getComponentType()).getInventory();
                 List<ItemStack> playerItemStacks = playerAddedStacks.values().stream().toList();
                 itemContainer.removeItemStacks(playerItemStacks);
                 tradeData.addItemStacksToTransitionContainer(playerUUID, itemContainer, playerAddedStacks.values().stream().toList());
