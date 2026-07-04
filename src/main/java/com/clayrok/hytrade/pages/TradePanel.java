@@ -219,12 +219,14 @@ public class TradePanel extends InteractiveCustomUIPage<EventActionData>
         {
             ItemStack itemStack = playerStorage.getItemStack(i);
             if (itemStack != null){
-                playerStacks.put((int)i, itemStack);
+                int qualityIndex = itemStack.getItem().getQualityIndex();
+                ItemQuality quality = ItemQuality.getAssetMap().getAsset(qualityIndex);
+                if(quality != null && !"Technical".equals(quality.getId())){
+                    playerStacks.put((int)i, itemStack);
+                    continue;
+                }
             }
-            else
-            {
-                emptySlotsCount++;
-            }
+            emptySlotsCount++;
         }
 
         tradeData.playersInventory.put(playerUUID, playerStacks);

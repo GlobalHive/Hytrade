@@ -1,17 +1,21 @@
 {
-  "Group": "com.clayrok",
-  "Name": "Hytrade",
-  "Version": "1.0.8",
-  "Description": "Enables player-to-player secure trading.",
-  "Authors": [
-    {
-      "Name": "Clayrok"
-    }
-  ],
-  "ServerVersion": ">=0.5.1",
-  "LoadBefore": {},
-  "DisabledByDefault": false,
-  "IncludesAssetPack": true,
-  "SubPlugins": [],
-  "Main": "com.clayrok.hytrade.Hytrade"
+    "Group": "com.clayrok",
+    "Name": "Hytrade",
+    "Version": "1.0.9",
+    "Description": "Enables player-to-player secure trading.",
+    "Authors": [
+        {
+            "Name": "Clayrok"
+        }
+    ],
+    "ServerVersion": ">=0.5.1",
+    "LoadBefore": {
+        
+    },
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true,
+    "SubPlugins": [
+        
+    ],
+    "Main": "com.clayrok.hytrade.Hytrade"
 }
