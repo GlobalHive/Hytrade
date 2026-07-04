@@ -431,7 +431,7 @@ public class TradePanel extends InteractiveCustomUIPage<EventActionData>
 
         String itemName = TranslationHelper.getItemStackDisplayName(playerRef.getLanguage(), itemStack);
         itemName = itemName != null && itemName.length() > 0 ? itemName : TranslationHelper.getItemStackDisplayName("en-US", itemStack);
-        itemName = itemName != null && itemName.length() > 0 ? itemName : "";
+        itemName = itemName != null && itemName.length() > 0 ? itemName : itemStack.getItem().getTranslationKey();
 
         uiBuilder.append(groupId, "Pages/TradePanel/Elements/ItemButton.ui");
 
