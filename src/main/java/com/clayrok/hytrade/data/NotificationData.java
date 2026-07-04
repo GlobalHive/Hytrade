@@ -1,7 +1,5 @@
 package com.clayrok.hytrade.data;
 
-import com.hypixel.hytale.server.core.universe.PlayerRef;
-
 public class NotificationData
 {
     public String title;

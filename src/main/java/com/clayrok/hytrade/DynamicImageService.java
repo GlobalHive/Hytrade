@@ -1,7 +1,6 @@
 package com.clayrok.hytrade;
 
 import com.hypixel.hytale.common.util.ArrayUtil;
-import com.hypixel.hytale.protocol.Packet;
 import com.hypixel.hytale.protocol.ToClientPacket;
 import com.hypixel.hytale.protocol.packets.setup.AssetFinalize;
 import com.hypixel.hytale.protocol.packets.setup.AssetInitialize;

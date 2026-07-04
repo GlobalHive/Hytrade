@@ -7,8 +7,6 @@ import java.util.Map;
 import java.util.UUID;
 
 import com.clayrok.hytrade.Hytrade;
-import com.clayrok.hytrade.HytradeConfig;
-import com.clayrok.hytrade.helpers.TranslationHelper;
 import com.hypixel.hytale.server.core.inventory.ItemStack;
 import com.hypixel.hytale.server.core.inventory.container.ItemContainer;
 import com.hypixel.hytale.server.core.inventory.container.SimpleItemContainer;

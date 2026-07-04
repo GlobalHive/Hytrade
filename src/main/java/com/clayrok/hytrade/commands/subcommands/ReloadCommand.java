@@ -1,6 +1,5 @@
 package com.clayrok.hytrade.commands.subcommands;
 
-import com.clayrok.hytrade.Hytrade;
 import com.clayrok.hytrade.HytradeConfig;
 import com.clayrok.hytrade.data.NotificationData;
 import com.clayrok.hytrade.data.PlayerConfigData;

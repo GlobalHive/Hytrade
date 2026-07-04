@@ -5,7 +5,6 @@ import com.clayrok.hytrade.data.EventActionData;
 import com.clayrok.hytrade.data.TradeContentLayoutData;
 import com.clayrok.hytrade.helpers.TranslationHelper;
 import com.google.gson.JsonElement;
-import com.clayrok.hytrade.helpers.TranslationHelper;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.hypixel.hytale.component.Ref;
@@ -26,7 +25,6 @@ import org.checkerframework.checker.nullness.compatqual.NonNullDecl;
 
 import java.security.MessageDigest;
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;

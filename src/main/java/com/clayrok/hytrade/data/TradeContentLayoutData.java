@@ -1,20 +1,9 @@
 package com.clayrok.hytrade.data;
 
-import com.clayrok.hytrade.HytradeConfig;
-import com.clayrok.hytrade.HytradeVaultUnlocked;
-import com.clayrok.hytrade.helpers.TranslationHelper;
-import com.hypixel.hytale.function.consumer.TriConsumer;
 import com.hypixel.hytale.protocol.Vector2i;
-import com.hypixel.hytale.protocol.packets.interface_.CustomUIEventBindingType;
-import com.hypixel.hytale.server.core.ui.Value;
-import com.hypixel.hytale.server.core.ui.builder.EventData;
 import com.hypixel.hytale.server.core.ui.builder.UICommandBuilder;
-import com.hypixel.hytale.server.core.ui.builder.UIEventBuilder;
-import com.hypixel.hytale.server.core.universe.PlayerRef;
 
-import java.util.ArrayList;
 import java.util.List;
-import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 
 public class TradeContentLayoutData

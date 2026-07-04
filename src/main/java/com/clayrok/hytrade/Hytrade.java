@@ -224,7 +224,6 @@ public class Hytrade extends JavaPlugin
                 Map<Integer, ItemStack> playerAddedStacks = tradeData.playersItemsPools.get(playerUUID);
                 Ref<EntityStore> ref = playerRef.getReference();
                 Store<EntityStore> store = ref.getStore();
-                Player player = store.getComponent(ref, Player.getComponentType());
                 ItemContainer itemContainer = store.getComponent(ref, InventoryComponent.Storage.getComponentType()).getInventory();
                 List<ItemStack> playerItemStacks = playerAddedStacks.values().stream().toList();
                 itemContainer.removeItemStacks(playerItemStacks);
