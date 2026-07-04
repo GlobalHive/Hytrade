@@ -13,6 +13,7 @@ import com.hypixel.hytale.component.Store;
 import com.hypixel.hytale.protocol.SoundCategory;
 import com.hypixel.hytale.protocol.packets.interface_.CustomPageLifetime;
 import com.hypixel.hytale.protocol.packets.interface_.CustomUIEventBindingType;
+import com.hypixel.hytale.server.core.asset.type.item.config.ItemQuality;
 import com.hypixel.hytale.server.core.asset.type.soundevent.config.SoundEvent;
 import com.hypixel.hytale.server.core.entity.entities.player.pages.InteractiveCustomUIPage;
 import com.hypixel.hytale.server.core.inventory.InventoryComponent;
@@ -209,16 +210,15 @@ public class TradePanel extends InteractiveCustomUIPage<EventActionData>
 
     private void buildInventoryList(UICommandBuilder uiBuilder, UIEventBuilder eventBuilder, Ref<EntityStore> ref, Store<EntityStore> store)
     {
-        ItemContainer playerStorage = store.getComponent(ref, InventoryComponent.Storage.getComponentType()).getInventory();
+        //store.getComponent(ref, InventoryComponent.Storage.getComponentType());
+        ItemContainer playerStorage = InventoryComponent.getCombined(store, ref, InventoryComponent.HOTBAR_STORAGE_BACKPACK);
         
         Map<Integer, ItemStack> playerStacks = new HashMap<>();
 
         for (short i = 0; i < playerStorage.getCapacity(); i++)
         {
             ItemStack itemStack = playerStorage.getItemStack(i);
-
-            if (itemStack != null)
-            {
+            if (itemStack != null){
                 playerStacks.put((int)i, itemStack);
             }
             else
