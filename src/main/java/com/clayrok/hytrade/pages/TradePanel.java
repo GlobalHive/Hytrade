@@ -13,7 +13,6 @@ import com.hypixel.hytale.component.Store;
 import com.hypixel.hytale.protocol.SoundCategory;
 import com.hypixel.hytale.protocol.packets.interface_.CustomPageLifetime;
 import com.hypixel.hytale.protocol.packets.interface_.CustomUIEventBindingType;
-import com.hypixel.hytale.server.core.asset.type.item.config.ItemQuality;
 import com.hypixel.hytale.server.core.asset.type.soundevent.config.SoundEvent;
 import com.hypixel.hytale.server.core.entity.entities.player.pages.InteractiveCustomUIPage;
 import com.hypixel.hytale.server.core.inventory.InventoryComponent;
@@ -429,7 +428,7 @@ public class TradePanel extends InteractiveCustomUIPage<EventActionData>
 
         String itemName = TranslationHelper.getItemStackDisplayName(playerRef.getLanguage(), itemStack);
         itemName = itemName != null && itemName.length() > 0 ? itemName : TranslationHelper.getItemStackDisplayName("en-US", itemStack);
-        itemName = itemName != null && itemName.length() > 0 ? itemName : "";
+        itemName = itemName != null && itemName.length() > 0 ? itemName : itemStack.getItem().getTranslationKey();
 
         uiBuilder.append(groupId, "Pages/TradePanel/Elements/ItemButton.ui");
 
