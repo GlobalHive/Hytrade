@@ -15,9 +15,4 @@ public class HytradeCommand extends AbstractCommandCollection
         addSubCommand(new ReloadCommand());
         addSubCommand(new IgnoreCommand());
     }
-
-    @Override
-    protected boolean canGeneratePermission() {
-        return false;
-    }
 }

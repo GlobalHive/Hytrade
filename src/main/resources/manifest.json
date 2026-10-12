@@ -1,14 +1,14 @@
 {
     "Group": "com.clayrok",
     "Name": "Hytrade",
-    "Version": "1.0.9",
+    "Version": "1.1.0",
     "Description": "Enables player-to-player secure trading.",
     "Authors": [
         {
             "Name": "Clayrok"
         }
     ],
-    "ServerVersion": ">=0.5.1",
+    "ServerVersion": ">=0.7.0 <0.8.0",
     "LoadBefore": {
         
     },
